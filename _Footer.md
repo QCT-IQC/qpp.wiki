@@ -1,1 +1,1 @@
-(c) Copyright 2013 - 2018 Vlad Gheorghiu
+(c) Copyright 2013 - 2019 Vlad Gheorghiu

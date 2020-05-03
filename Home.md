@@ -1,7 +1,7 @@
 ## Wiki contents
 
 - [1. Introduction](1.-Introduction)
-- [2. Building instructions for POSIX-compliant platforms](2.-Building-instructions-for-POSIX-compliant-platforms)
+- [2. Building instructions for POSIX compliant platforms](2.-Building-instructions-for-POSIX-compliant-platforms)
 - [3. Building instructions for Windows platforms](3.-Building-instructions-for-Windows-platforms)
 - [4. Data types, constants and global objects](4.-Data-types,-constants-and-global-objects)
 - [5. Simple examples](5.-Simple-examples)

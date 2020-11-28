@@ -1,1 +1,1 @@
-(c) Copyright 2013 - 2020 Vlad Gheorghiu
+Copyright 2013 - 2021 (c) softwareQ Inc. All rights reserved.

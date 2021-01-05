@@ -13,7 +13,7 @@
 ## License
 
 [Quantum++](https://github.com/softwareqinc/qpp) is distributed under the MIT license. 
-Please see the [`LICENSE`](https://github.com/softwareqinc/qpp/blob/master/LICENSE) file for 
+Please see the [`LICENSE`](https://github.com/softwareqinc/qpp/blob/main/LICENSE) file for 
 more details.
 
 ---

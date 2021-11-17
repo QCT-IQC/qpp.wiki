@@ -7,6 +7,7 @@
 - [5. Brief description of the library's file structure](5.-Brief-description-of-the-library's-file-structure)
 - [6. Advanced topics](6.-Advanced-topics)
 - [7. Unit testing](7.-Unit-testing)
+- [8. pyqpp](8.-pyqpp)
 
 ---
 ## License

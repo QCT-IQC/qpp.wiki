@@ -1,1 +1,1 @@
-Copyright 2013 - 2021 (c) softwareQ Inc. All rights reserved.
+Copyright (c) 2013 - 2022 softwareQ Inc. All rights reserved.
